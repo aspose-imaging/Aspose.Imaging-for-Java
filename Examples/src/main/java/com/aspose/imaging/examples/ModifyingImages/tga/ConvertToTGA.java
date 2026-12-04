@@ -9,6 +9,7 @@ import com.aspose.imaging.fileformats.jpeg.JpegImage;
 import com.aspose.imaging.fileformats.tga.TgaImage;
 import com.aspose.imaging.imageoptions.TgaOptions;
 
+import java.util.Calendar;
 import java.util.Date;
 
 public class ConvertToTGA
@@ -48,7 +49,7 @@ public class ConvertToTGA
             image.setAuthorComments("Comment");
             image.setImageId("ImageId");
             image.setJobNameOrId("Important Job");
-            image.setJobTime(new Date(0, 0, 10));
+            image.setJobTime(new Date(0, Calendar.JANUARY, 10));
             image.setTransparentColor(Color.fromArgb(123));
             image.setSoftwareId("SoftwareId");
             image.setSoftwareVersion("abc1");

@@ -32,7 +32,7 @@ public class OpenWebPFile
             {
                 image.resize(300, 450, ResizeType.HighQualityResample);
                 image.crop(new Rectangle(10, 10, 200, 300));
-                image.rotateFlipAll(RotateFlipType.Rotate90FlipX);
+                image.rotateFlip(RotateFlipType.Rotate90FlipX);
                 image.save(ms);
             }
 

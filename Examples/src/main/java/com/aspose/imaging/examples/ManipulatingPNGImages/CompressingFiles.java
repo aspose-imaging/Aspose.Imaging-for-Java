@@ -22,7 +22,7 @@ public class CompressingFiles
 				// Create an instance of PngOptions for each resultant PNG
 				PngOptions options = new PngOptions();
 				// Set CompressionLevel
-				options.setCompressionLevel(i);
+				options.setPngCompressionLevel(i);
 				// Save result on disk (or stream)
 				image.save(outDir + "CompressingFiles_out" + i + ".png", options);
 			}

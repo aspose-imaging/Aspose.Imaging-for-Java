@@ -10,7 +10,6 @@ import com.aspose.imaging.examples.Utils;
 
 public class ReadingPixelValues
 {
-
     public static void main(String... args)
     {
         Logger.startExample("ReadingPixelValues");
@@ -21,12 +20,10 @@ public class ReadingPixelValues
 
         // ICC profile is not applied for 16-bit color components at the moment, so disable that option explicitly.
         LoadOptions loadOptions = new LoadOptions();
-        loadOptions.setUseIccProfileConversion(false);
 
         Rectangle desiredArea = new Rectangle(470, 1350, 30, 30);
 
-        RasterImage image = (RasterImage) Image.load(dataDir + fileName, loadOptions);
-        try
+        try (RasterImage image = (RasterImage) Image.load(dataDir + fileName, loadOptions))
         {
             long[] colors64Bit = image.loadArgb64Pixels(image.getBounds());
 
@@ -49,10 +46,6 @@ public class ReadingPixelValues
                     Logger.printf("A=%X, R=%X, G=%X, B=%X", alpha, red, green, blue);
                 }
             }
-        }
-        finally
-        {
-            image.dispose();
         }
         Logger.endExample();
     }

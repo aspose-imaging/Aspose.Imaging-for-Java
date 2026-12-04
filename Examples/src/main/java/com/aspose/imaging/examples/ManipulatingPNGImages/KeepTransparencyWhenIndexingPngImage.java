@@ -20,7 +20,7 @@ public class KeepTransparencyWhenIndexingPngImage
         try (RasterImage image = (RasterImage) Image.load(dataDir + "template.png"))
         {
             PngOptions options = new PngOptions();
-            options.setCompressionLevel(8);
+            options.setPngCompressionLevel(8);
             options.setColorType(PngColorType.IndexedColor);
             options.setPalette(ColorPaletteHelper.getCloseTransparentImagePalette(image, 256));
             options.setFilterType(PngFilterType.Avg);

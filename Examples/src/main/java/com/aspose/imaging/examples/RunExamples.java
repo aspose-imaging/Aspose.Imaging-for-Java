@@ -119,6 +119,9 @@ public class RunExamples
 		//// =====================================================
 
 		Logger.println("Running modifying and converting images tests:");
+
+		SupportPSBlendingModes.main(args);
+		DeferredOperationsPipeline.main(args);
 		_3DLutCubeSupport.main(args);
         ExtendExifMetadataForRasterImage.main(args);
         SupportOfDigitalSignature.main(args);

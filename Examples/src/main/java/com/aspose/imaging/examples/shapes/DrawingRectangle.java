@@ -15,7 +15,7 @@ public class DrawingRectangle
             bmpCreateOptions.setBitsPerPixel(32);
 
             // Define the source property for the instance of BmpOptions
-            bmpCreateOptions.setSource(new com.aspose.imaging.sources.StreamSource(new java.io.ByteArrayInputStream(new byte[100 * 100 * 4])));
+            bmpCreateOptions.setSource(new com.aspose.imaging.sources.StreamSource());
 
             // Creates an instance of Image and call Create method by passing the bmpCreateOptionsobject
             try (com.aspose.imaging.Image image = com.aspose.imaging.Image.create(bmpCreateOptions, 100, 100))
